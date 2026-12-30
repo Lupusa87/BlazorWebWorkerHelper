@@ -1,5 +1,15 @@
 # Blazor Web Worker Helper
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+> It targets .NET 5. It relies on `IJSUnmarshalledRuntime`, which Microsoft has made obsolete. Do not use it with .NET 9 and later.
+
+Use [.NET on Web Workers](https://learn.microsoft.com/aspnet/core/blazor/blazor-with-dotnet-on-web-workers) instead (.NET 10+).
+
+The original documentation is below, for reference.
+
+---
+
 
 ![](https://placehold.it/15/ffffff/000000?text=+)  
 
@@ -36,4 +46,3 @@ and for **shared** web worker [here](https://lupblazordemos.z13.web.core.windows
 
 You can see code for dedicated [here](https://github.com/Lupusa87/LupusaBlazorProjects/blob/master/BlazorApp1/Pages/DedicatedWebWorkerPage.cshtml) and for shared [here](https://github.com/Lupusa87/LupusaBlazorProjects/blob/master/BlazorApp1/Pages/SharedWebWorkerPage.cshtml)
 
-Any PRs are welcome.
